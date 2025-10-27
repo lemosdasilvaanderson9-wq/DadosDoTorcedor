@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de torcedor</title>
+
+</head>
+
+<body>
+    <h1>Cadastro de Torcedor</h1>
+    <h2>Dados do Torcedor</h2>
+
+    <label for="nome">Nome completo:</label>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+    
+    <label for="cpf">cpf:</label>
+    <input type="text" name="cpf" id="cpf" placeholder="número de cpf">
+
+    <p>Quantas vezes</p>
+    <input type="radio" name="vezes" id="raramente">
+    <label for="raramente">raramente</label>
+
+    <input type="radio" name="vezes" id="pouco">
+    <label for="pouco">pouco</label>
+
+    <input type="radio" name="vezes" id="muito">
+    <label for="muito">muito</label>
+
+    <input type="radio" name="vezes" id="frequentemente">
+    <label for="frequentemente">frequentemente</label>
+
+    <input type="checkbox" name="socio" id="socio">
+    <label for="socio">sou sócio torcedor</label>
+
+    <input type="checkbox" name="camisa" id="camisa">
+    <label for="camisa">possuo camisa oficial</label>
+
+    <select name="select" id="select">
+        <option value="">selecione uma opção</option>
+        <option value="Palmeiras">Palmeiras</option>
+        <option value="Santos">Santos</option>
+        <option value="Flamengo">Flamengo</option>
+        <option value="Vasco">Vasco</option>
+        <option value="São Paulo">São Paulo</option>
+    </select>
+
+    <button>enviar</button>
+    <button>limpar</button>
+
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-direction: column;
+        }
+    </style>
+</body>
+
+</html>
